@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+div {
+    text-align: left;
+}
+
+table {
+    width: 90%;
+    height: 10vh;
+    margin: 5vh auto;
+}
+
+td {
+    width: 5%;
+    height: 8vh;
+}
+
+.border {
+    border: 1px solid;
+    text-align: center;
+    padding: .5rem;
+}
+
+.naometais {
+    background-color: rgb(90, 218, 90);
+}
+
+.gasesnobres {
+    background-color: rgb(2, 122, 191);
+}
+
+.metaisalcalinos {
+    background-color: rgb(250, 187, 69);
+}
+
+.metaisalcalinosT {
+    background-color: rgb(255, 255, 102);
+}
+
+.semimetais {
+    background-color: rgb(30, 186, 186);
+}
+
+.halogenios {
+    background-color: rgb(91, 237, 189);
+}
+
+.outrosmetais {
+    background-color: rgb(115, 150, 169);
+
+}
+
+.metaisdeT {
+    background-color: rgb(220, 106, 106);
+}
+
+.actinideos {
+    background-color: rgb(221, 128, 221);
+}
+
+
+.lantanideos {
+    background-color: rgb(111, 215, 223);
+}
+
+#qnaometais{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(90, 218, 90);
+}
+.tdformat{
+ display: inline-block;
+ 
+}
+#qgasesnobres{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(2, 122, 191);
+}
+
+#qmetaisalcalinos{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(250, 187, 69);
+}
+#qmetaisalcalinost{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(255, 255, 102);
+
+}
+ #qsemimetais{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(30, 186, 186);
+ }
+
+ #qhalogenios{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(91, 237, 189);
+ }
+
+ #qoutrosmetais{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(115, 150, 169);
+ }
+
+ #qmetaistransicao{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(220, 106, 106);
+
+
+ }
+
+ #qlatanideos{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(111, 215, 223);
+ }
+
+ #qactinidios{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(221, 128, 221);
+ }
